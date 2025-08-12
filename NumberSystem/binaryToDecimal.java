@@ -16,5 +16,6 @@ public class binaryToDecimal {
             powerOf2 *= 2;
         }
         System.out.println("Binary no. in Decinal from is:" + sum);
+        sc.close();
     }
 }
